@@ -1,0 +1,39 @@
+# Python
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Local memory / db
+kv_memory.json
+chroma_db/
+chroma.sqlite3
+*.sqlite3
+
+# Editors + OS
+.vscode/
+.idea/
+.DS_Store
+
+fastapi
+uvicorn
+pydantic
+python-dotenv
+Pillow
+pytesseract
+pdf2image
+python-docx
+sentence-transformers
+chromadb
+langchain-community
+langchain-text-splitters
+langchain-core
+langchain-chroma
+langchain-huggingface
+langchain-ollama
+langchain-classic

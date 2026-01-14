@@ -1,0 +1,4 @@
+Meeting Notes:
+- Discussed implementation of RAG for internal knowledge base.
+- Next steps: integrate Chroma and OpenAI embeddings.
+- Review results and improve retrieval accuracy.

@@ -1,0 +1,6 @@
+FAQ:
+Q: What is RAG?
+A: RAG stands for Retrieval-Augmented Generation — it combines information retrieval with LLMs.
+Q: Who do I contact for IT support?
+A: Please email support@company.com.
+
