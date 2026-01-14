@@ -18,4 +18,4 @@ Minimal Retrieval-Augmented-Generation (RAG) demo using FastAPI + LangChain comp
 python -m venv venv
 source venv/bin/activate
 pip install --upgrade pip
-pip install -r requirements.txt
+pip install -r requirements.txt# rag_project
